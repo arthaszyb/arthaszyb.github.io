@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { site } from '../../data/site';
+---
+<BaseLayout
+  title="About"
+  description="关于 Sean Jho（Yang Zhou / Arthas）：在腾讯和 Shopee 做了 12 年以上的 SRE 与云工程，现在做运维生产系统的 AI agent。"
+>
+  <div class="wrap">
+    <p class="kicker">About</p>
+    <h1>About</h1>
+    <p>我是 <strong>Yang Zhou (Arthas)</strong>，Sean Jho 是这个站点的署名。现居新加坡。</p>
+    <p>过去 12 年多在<strong>腾讯</strong>和 <strong>Shopee</strong> 做 SRE 与云工程：支付平台、千 PB 级日志系统、6 万核规模的 Kubernetes 迁移。现在负责 Shopee Digital Employee 项目里 Marketplace SRE 方向的工作，用 Claude Code 构建处理日常运维（故障响应、诊断、例行操作）的 AI agent。</p>
+    <p>这里的文章从 2013 年写起，早期是 Linux、数据库、网络和监控的排障笔记，近几年以 AI agent 工程实践为主。</p>
+    <h2>开源项目</h2>
+    <ul>
+      <li><a href="https://github.com/arthaszyb/bright-talent">bright-talent</a>：企业级 AI agent 平台的参考设计，含声明式 agent 实例、带 CI 门禁的版本化 skill 和回放评测。</li>
+      <li><a href="https://github.com/arthaszyb/aitop">aitop</a>：在一个视图里看本机所有 Claude Code 和 Codex 会话，等你处理的排在最前。</li>
+      <li><a href="https://github.com/arthaszyb/agent-junk-cleaner">Disk Steward</a>：找出 AI 编程 agent 在 Mac 上留下的文件，你确认后才删除。</li>
+      <li><a href="https://github.com/arthaszyb/claude-enterprise-usage">claude-enterprise-usage</a>：在 VS Code 里显示 Claude Code 配额和当月用量。</li>
+    </ul>
+    <h2>联系</h2>
+    <p>邮箱：<a href={`mailto:${site.email}`}>{site.email}</a></p>
+    <p>GitHub：<a href={site.github}>arthaszyb</a> · LinkedIn：<a href="https://www.linkedin.com/in/yang-zhou-00697a320">Yang Zhou</a></p>
+  </div>
+</BaseLayout>

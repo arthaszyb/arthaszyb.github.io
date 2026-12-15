@@ -1,0 +1,17 @@
+{
+  "banner": {
+    "image": "/images/bg-clover.webp"
+  },
+  "accent": {
+    "light": "",
+    "dark": ""
+  },
+  "analytics": {
+    "goatcounter": "arthaszyb"
+  },
+  "verification": {
+    "google": "eUOMEBhKNdS2-qmcXcP6cLn94yicEQkWfiG6pOkNN3U",
+    "bing": "",
+    "baidu": ""
+  }
+}
